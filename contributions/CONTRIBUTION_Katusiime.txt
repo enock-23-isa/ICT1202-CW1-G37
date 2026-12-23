@@ -1,0 +1,6 @@
+Name:katusiime promrose
+Registration number:VU-BIT-2607-2052-DAY
+Role:problem analyst
+File location: design/ipo_table.pdf
+What I produced: IPO table
+Main commits:688ba49  Add IPO table for case 37 Version G
