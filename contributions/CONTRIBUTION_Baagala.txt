@@ -1,0 +1,10 @@
+Name: Baagala Angel
+Reg. number: VU-BCD-2607-3839-DAY
+Role: Coder
+What I produced:
+ * #include, main and the title
+* the two prompts, with checks for range, letters and decimals
+* the receipt
+* two extensions, a summary line and a thank-you
+My main commits:9011e1f
+ Add main, inputs, checks, receipt and extensions
