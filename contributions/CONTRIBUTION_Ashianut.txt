@@ -1,0 +1,10 @@
+Name: Ashianut Shamma
+Reg. number: VU-BCD-2607-4397-DAY
+Role: Flowchart designer
+What I produced:
+ -  The first half of the flowchart in
+   design/flowchart.drawio: start and title,
+   hours input and check, outside-town input
+   and check, error messages and connector A
+My main commits :
+ 1940394f Add flowchart inputs and check
