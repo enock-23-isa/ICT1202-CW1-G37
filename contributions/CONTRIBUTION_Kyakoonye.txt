@@ -1,0 +1,7 @@
+Name: Kyakoonye
+Reg. number: VU-BIT-2607-4406-DAY
+Role: Flowchart designer
+What I produced:Has Kwagala Nicholas i added a personal test row 6 screenshort to the tests folder and committed it to the GitHub of our group 37 project
+ - 
+My main commits (short commit IDs):
+9c9e355 Add personal test row 6 screenshot for Kyakoonye
