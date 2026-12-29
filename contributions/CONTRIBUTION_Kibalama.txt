@@ -2,5 +2,7 @@ Name: Kibalama Ian
 Reg. number: VU-BSF-2607-3694-DAY
 Role: Pseudocode writer
 What I produced:
- - 
+ - I added some inputs with the help of claude
 My main commits (short commit IDs):
+c3937fd Add personal test row 4 screenshot for Kibalama
+29094c5 Add contribution file for Kibalama
