@@ -2,11 +2,14 @@ Name: Dhuol Mach Dhuol
 Reg. number: VU-BCS-2607-5199-DAY
 Role: Problem analyst
 What I produced:
- Added and organized the rules list for Case 37 Version G is the for the project.
-Reviewed and analyst the problem requirements such as tidy wording and numberings.
-Correct the 8 hours examples and fuel fee rule lists.
-Added the completed rule list and supporting test row 9 screenshot to the repository.
+ - Wrote and organized the rules list for Case 37 Version G.
+- Corrected the 8 hour example and the fuel fee.
+- Tidied the wording, numbering and punctuation.
+- Added my test row 9 screenshot.
+
 
 My main commits (short commit IDs):
-15ba2f726cc48016391d405bd12ae42efa60b0ae
-Dhuol Mach Dhuol, the problem analyst particularly rule list, contributed by analyzing the project requirements, developing and organizing the rule list, and ensuring that the identified rules were properly documented in the project repository. 
+11ac1cc - Add rules list for Case 37 Version G
+e3c8f1d - Add personal test row 9 screenshot
+50c3974 - Correct the 8 hour example and fuel fee
+e33979a - Tidy wording and numbering in rules list
