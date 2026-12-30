@@ -8,10 +8,10 @@ Hours of hire              Rate per hour.
 The rate  for the band however applies to every hour hired, not just the hours within that band as shown above for example;
 2 hours: 2 * 8,000 = UGX 16,000.
 5 hours: 5 * 7,000 = UGX 35,000.
-8 hours: 8 * 6,000 = UGX 6,000.
+8 hours: 8 * 6,000 = UGX 48,000.
 
 2. Fuel top-up fee
-The fuel top-up fee is UGX 5,OOO.
+The fuel top-up fee is UGX 5,000.
 Outside town = 1:Add UGX 5,000.
 Outside town = 0:Add UGX 0.
 The fee is added only once per trip
