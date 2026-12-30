@@ -1,31 +1,32 @@
 START
-
     OUTPUT "Boda-boda Fare Calculator"
     OUTPUT "Client: Chairperson of a Boda-boda Stage"
     OUTPUT "Group: 37 (Day)"
     OUTPUT ""
-
     OUTPUT "Enter hours of hire (1 to 12): "
     INPUT hours
-
+    IF hours is not a whole number (contains letters or decimals) THEN
+        OUTPUT "Invalid: enter a whole number only. No slip is printed."
+        END
+    END IF
     IF hours < 1 THEN
         OUTPUT "Invalid: hours below 1. No slip is printed."
         END
     END IF
-
     IF hours > 12 THEN
         OUTPUT "Invalid: hours above 12. No slip is printed."
         END
     END IF
-
     OUTPUT "Trip outside the town zone? (1 = yes, 0 = no): "
     INPUT outsideTown
-
+    IF outsideTown is not a whole number (contains letters or decimals) THEN
+        OUTPUT "Invalid: enter a whole number only. No slip is printed."
+        END
+    END IF
     IF outsideTown < 0 OR outsideTown > 1 THEN
         OUTPUT "Invalid: outside-town answer must be 1 or 0. No slip is printed."
         END
     END IF
-
     IF hours >= 1 AND hours <= 3 THEN
         ratePerHour ← 8000
     ELSE IF hours >= 4 AND hours <= 6 THEN
@@ -33,16 +34,15 @@ START
     ELSE
         ratePerHour ← 6000
     END IF
-
     IF outsideTown = 1 THEN
         fuelTopUp ← 5000
+        zoneText ← "outside town"
     ELSE
         fuelTopUp ← 0
+        zoneText ← "inside town"
     END IF
-
     hireCharge ← ratePerHour * hours
     totalCost ← hireCharge + fuelTopUp
-
     OUTPUT ""
     OUTPUT "========== FARE SLIP =========="
     OUTPUT "Rate per hour:      ", ratePerHour, " UGX"
@@ -51,5 +51,6 @@ START
     OUTPUT "-------------------------------"
     OUTPUT "Total cost:         ", totalCost, " UGX"
     OUTPUT "================================"
-
+    OUTPUT "Summary: ", hours, " hours booked, ", zoneText
+    OUTPUT "Thank you for using the Boda-boda Fare Calculator."
 END
