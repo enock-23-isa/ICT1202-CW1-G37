@@ -2,14 +2,14 @@ Name: Dhuol Mach Dhuol
 Reg. number: VU-BCS-2607-5199-DAY
 Role: Problem analyst
 What I produced:
- - Wrote and organized the rules list for Case 37 Version G.
+- Wrote and organized the rules list for Case 37 Version G.
 - Corrected the 8 hour example and the fuel fee.
 - Tidied the wording, numbering and punctuation.
 - Added my test row 9 screenshot.
-
 
 My main commits (short commit IDs):
 11ac1cc - Add rules list for Case 37 Version G
 e3c8f1d - Add personal test row 9 screenshot
 50c3974 - Correct the 8 hour example and fuel fee
 e33979a - Tidy wording and numbering in rules list
+229e1d0 - Fix punctuation in calculations
