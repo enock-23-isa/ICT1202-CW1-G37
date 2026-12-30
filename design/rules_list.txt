@@ -1,4 +1,4 @@
-Hourly hire charges
+1. Hourly hire charges 
 There are three hourly bands according to the test sheet.
 
 Hours of hire              Rate per hour.
@@ -14,7 +14,7 @@ The rate  for the band however applies to every hour hired, not just the hours w
 The fuel top-up fee is UGX 5,000.
 Outside town = 1:Add UGX 5,000.
 Outside town = 0:Add UGX 0.
-The fee is added only once per trip
+The fee is added only once per trip.
 
 3. Valid inputs
 In this case, there are two inputs;
@@ -22,14 +22,14 @@ Hours of hire: Must be a whole number from 1 to 12.
 Trip outside the town zone: Must be either 1 or 0.
 
 4. Invalid inputs
-In this case, it works in such a way that if the customer enters incorrect information.
+If the customer enters an invalid input, the program must:
 Display a rejection message.
 Identify which input is incorrect.
 Do not print a slip.
-Do not print a total
+Do not print a total.
 
 5. Calculations
 Hire charge:
-Hours of hire * hourly.
+Hours of hire * hourly rate:
 Total charge:
 Hire charge + fuel top-up fee.
