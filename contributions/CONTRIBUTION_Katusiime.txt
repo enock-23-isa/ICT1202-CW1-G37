@@ -1,6 +1,17 @@
-Name:katusiime promrose
-Registration number:VU-BIT-2607-2052-DAY
-Role:problem analyst
-File location: design/ipo_table.pdf
-What I produced: IPO table
-Main commits:688ba49  Add IPO table for case 37 Version G
+Name: Katusiime Promrose
+Reg. number: VU-BIT-2607-2052-DAY
+Role: Problem analyst
+What I produced:
+ - The Input-Process-Output table for Case 37, Version G
+   (design/ipo_table.md and design/ipo_table.pdf). It shows the two
+   inputs, the checks, the three hour bands and their rates, the fuel
+   top-up, and how the hire charge and total are worked out.
+ - A correction to the table (design/ipo_table.md), so that it shows
+   the rejection message for a wrong outside-town answer.
+ - My personal test row, row 2 (tests/row2_Katusiime.png): 4 hours,
+   inside town, total UGX 28,000.
+My main commits (short commit IDs):
+ 688ba49 Add IPO table for case 37 Version G
+ 948c2b7 Add IPO table for Version G
+ 39bc228 Correct the outside-town rejection in the IPO table
+ ef7ed13 Add personal test row 2 screenshot for Katusiime
