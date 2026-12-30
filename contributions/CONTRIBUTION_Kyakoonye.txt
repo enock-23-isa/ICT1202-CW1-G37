@@ -1,0 +1,12 @@
+Name: Kyakoonye Kwagala Nicholas
+Reg. number: VU-BIT-2607-4406-DAY
+Role: Flowchart designer
+What I produced:
+ - Second half of the flowchart (design/flowchart.drawio and flowchart.pdf):
+   rate bands, fuel top-up, hire charge, total and fare slip
+ - My personal test screenshot (tests/row6_Kyakoonye Kwagala Nicholas.png)
+
+My main commits :46b44be
+ 46b44be Add complete flowchart with rates, total and receipt
+ 0110ce9 Complete flowchart with rates, total and receipt
+ 9c9e355 Add personal test row 6 screenshot for Kyakoonye Kwagala Nicholas

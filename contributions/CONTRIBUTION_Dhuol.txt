@@ -1,0 +1,8 @@
+Name: Dhuol Mach Dhuol
+Reg. number: VU-BCS-2607-5199-DAY
+Role: Problem analyst
+What I produced:
+ - Rule lists, the program matched with the list of the rules and the screenshot was successfully added.
+My main commits (short commit IDs):
+15ba2f726cc48016391d405bd12ae42efa60b0ae
+Dhuol Mach Dhuol, VU-BCS-2607-5199-DAY, the problem analyst particularly rule list.

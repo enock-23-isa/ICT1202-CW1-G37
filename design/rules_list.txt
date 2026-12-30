@@ -1,0 +1,35 @@
+Hourly hire charges
+There are three hourly bands according to the test sheet.
+
+Hours of hire              Rate per hour.
+1-3 hours                      UGX 8,000
+4-6 hours                      UGX 7,000
+7-12 hours                     UGX 6,000
+The rate  for the band however applies to every hour hired, not just the hours within that band as shown above for example;
+2 hours: 2 * 8,000 = UGX 16,000.
+5 hours: 5 * 7,000 = UGX 35,000.
+8 hours: 8 * 6,000 = UGX 6,000.
+
+2. Fuel top-up fee
+The fuel top-up fee is UGX 5,OOO.
+Outside town = 1:Add UGX 5,000.
+Outside town = 0:Add UGX 0.
+The fee is added only once per trip
+
+3. Valid inputs
+In this case, there are two inputs;
+Hours of hire: Must be a whole number from 1 to 12.
+Trip outside the town zone: Must be either 1 or 0.
+
+4. Invalid inputs
+In this case, it works in such a way that if the customer enters incorrect information.
+Display a rejection message.
+Identify which input is incorrect.
+Do not print a slip.
+Do not print a total
+
+5. Calculations
+Hire charge:
+Hours of hire * hourly.
+Total charge:
+Hire charge + fuel top-up fee.

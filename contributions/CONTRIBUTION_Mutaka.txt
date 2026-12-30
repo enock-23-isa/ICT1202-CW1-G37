@@ -1,0 +1,7 @@
+Name: Mutaka Rodney
+Reg. number: VU-BSF-2607-4593-DAY
+Role: Coder
+What I produced:
+ - Rate bands, hire charge, fuel top-up and total
+   in src/cw1_g37.c
+My main commits (short commit IDs):8ca3f054 Add rate bands and total
