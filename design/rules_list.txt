@@ -30,6 +30,6 @@ Do not print a total.
 
 5. Calculations
 Hire charge:
-Hours of hire * hourly rate:
+Hours of hire * hourly rate.
 Total charge:
 Hire charge + fuel top-up fee.
