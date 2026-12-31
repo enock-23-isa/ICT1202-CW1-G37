@@ -1,0 +1,7 @@
+Name: Kayiza Alex
+Reg. number: VU-BBC-2607-1510-DAY
+Role: Coder
+What I produced:
+ - Added the test screenshot file `tests/row0_Kayiza.png` to the repository.
+My main commits (short commit IDs):
+- 231ef23 (Add Kayiza screenshot) 
