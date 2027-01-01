@@ -1,0 +1,9 @@
+Name: Nomwesigwa Tucker Jeff
+Reg. number: VU-BBC-2607-0972-DAY
+Role: Tester and documenter
+What I produced:
+ - Test screenshots rows 5 to 9 and my personal row 2
+ - DESIGN_DECISIONS.txt
+My main commits:
+cec4414
+2ebb497

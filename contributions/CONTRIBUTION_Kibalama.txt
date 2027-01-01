@@ -3,6 +3,10 @@ Reg. number: VU-BSF-2607-3694-DAY
 Role: Pseudocode writer
 What I produced:
  - I added some inputs with the help of claude
+I rectified the letters and decimal problem
 My main commits (short commit IDs):
 c3937fd Add personal test row 4 screenshot for Kibalama
 29094c5 Add contribution file for Kibalama
+d6b9642 Update contribution statement for Kibalama
+fc29d16 Add whole number checks and summary output to pseudocode
+f8e010b Add contribution statement for Kibalama
