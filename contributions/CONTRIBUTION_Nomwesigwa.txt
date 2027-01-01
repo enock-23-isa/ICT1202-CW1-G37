@@ -2,14 +2,8 @@ Name: Nomwesigwa Tucker Jeff
 Reg. number: VU-BBC-2607-0972-DAY
 Role: Tester and documenter
 What I produced:
- - Test screenshots for rows 5 to 9 (tests/row5.png to tests/row9.png)
- - My personal test row, row 2 (tests/row2_Nomwesigwa.png): 4 hours,
-   inside town, total UGX 28,000.
- - The design decision log (DESIGN_DECISIONS.txt)
-My main commits (short commit IDs):
- 3d7e854 Add test screenshots for rows 5 to 9
- 0d29fc9 Add personal test row 2 screenshot for Nomwesigwa
- a7a2989 Add design decision log
- 2ebb497 Add Design Decisions
- e2a5937 Update test screenshots for rows 5 to 9
- 9f89d60 Update personal test row 2 screenshot for Nomwesigwa
+ - Test screenshots rows 5 to 9 and my personal row 2
+ - DESIGN_DECISIONS.txt
+My main commits:
+cec4414
+2ebb497
