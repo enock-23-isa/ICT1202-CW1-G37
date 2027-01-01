@@ -1,0 +1,36 @@
+DESIGN DECISIONS - Group 37 (Day)
+Case 37: Boda-boda Fare Calculator, Version G
+Program: src/cw1_g37.c
+
+Written by the documenter from the program code, design/rules_list.txt,
+design/pseudocode.txt and the commit history of this repository.
+
+Decision 1: Data type for hours and money
+We chose: int for hours, rate per hour, hire charge, fuel top-up and total cost.
+Another option: float or double.
+Why: The rules list says hours must be a whole number, and every rate and fee in it is a whole number of UGX. int holds these values exactly and the slip prints with %d and no decimal places.
+
+Decision 2: How the hourly rate band is selected
+We chose: an if / else if / else chain that compares hours with the band limits (1-3, 4-6, 7-12).
+Another option: a switch statement with one case for each hour from 1 to 12.
+Why: Each band is a range of hours. A range is one comparison in an if statement but several cases in a switch, so three branches are enough and they match the three bands in the rules list.
+
+Decision 3: What happens after a wrong input
+We chose: print a message that names the wrong input, then end the program (return 0) before any slip or total is printed.
+Another option: a loop that asks again until the input is valid.
+Why: Section 4 of the rules list says an invalid input must show a rejection message, identify which input is wrong, and print no slip and no total. The pseudocode also ends at the first wrong input, and the program follows it.
+
+Decision 4: How letters and decimals are rejected
+We chose: check that scanf("%d") returns 1 and that the next character read by getchar() is the Enter key. This was added in commit 9011e1f, where the comment says the check rejects decimals and letters.
+Another option: check only that the number is in range.
+Why: A range check alone would read "2.5" as 2 and accept it. The scanf result catches letters, and the getchar check catches decimals and any extra text typed after the number.
+
+Decision 5: Rates, fuel fee and hour limits as named constants
+We chose: named constants. The rates and fuel fee (RATE_BAND_1, RATE_BAND_2, RATE_BAND_3, FUEL_TOPUP) were constants from the first version in commit 8ca3f05. The hour limits (LOWEST_HOURS, HIGHEST_HOURS, END_OF_BAND_1, START_OF_BAND_2, END_OF_BAND_2) were added in commit c24a300.
+We also considered: writing the numbers 1, 3, 4, 6 and 12 directly in the if conditions. The earlier version of the code did this and it was replaced in commit c24a300.
+Why: A name shows what each number means, and a rate or band limit can be changed in one place.
+
+Decision 6: Order of checking and calculating
+We chose: check hours first, then the outside-town answer, and calculate only after both inputs have passed.
+Another option: read both inputs first and check them together.
+Why: It follows the order in the pseudocode. A wrong hours value is rejected straight away, without asking the second question, and no rate or total is worked out from an invalid input.
