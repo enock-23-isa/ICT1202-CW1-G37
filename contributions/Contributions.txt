@@ -1,0 +1,11 @@
+Name: Baluku Innocent Zacharia
+Reg. number: VU-BIT-2607-4842-DAY
+Role: Tester and documenter
+What I produced:
+ - I tested the program with rows 1, 2, 3 and 4 of the test sheet
+   and saved a picture of each one in the tests folder. All the
+   answers were correct.
+ - I ran my own test, row 2 (tests/row2_Baluku.jpg). I typed 4 hours,
+   inside town, and the total was UGX 28,000.
+My main commits (short commit IDs):
+ bfff0da Test rows and my personal test row row2_Baluku
