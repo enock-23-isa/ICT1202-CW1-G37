@@ -1,0 +1,11 @@
+Name: Nomwesigwa Tucker Jeff
+Reg. number: VU-BBC-2607-0972-DAY
+Role: Tester and documenter
+What I produced:
+ - Added test screenshots for rows 5 to 9 (tests/row5.png to tests/row9.png)
+ - Added personal test row 2 screenshot (tests/row2_Nomwesigwa.png)
+ - Added the design decision log (DESIGN_DECISIONS.txt)
+My main commits (short commit IDs):
+a7a2989 Add design decision log
+0d29fc9 Add personal test row 2 screenshot for Nomwesigwa
+3d7e854 Add test screenshots for rows 5 to 9
