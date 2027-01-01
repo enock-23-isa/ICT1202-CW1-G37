@@ -1,0 +1,15 @@
+Name: Isabirye Enock
+Reg. number: VU-BCS-2607-4008-DAY
+Role: Group leader
+What I produced:
+ -  - I created the group repository on GitHub and invited the members.
+ - I made the project folders (src, design, tests, contributions)
+   and wrote the member list in README.txt.
+ - I updated the roles of the members in README.txt.
+ - I ran my own test, row 8 (tests/row8_Isabirye.png). I typed 13
+   hours and the program refused it, which is correct.
+My main commits (short commit IDs):
+ 33913bd Add personal test row 8 screenshot for Isabirye
+ 9586b44 Update member roles
+ 8ac0b3f Set up project folders and member list for Version G
+ 1382e92 first commit
