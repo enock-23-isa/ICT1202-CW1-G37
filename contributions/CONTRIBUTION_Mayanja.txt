@@ -1,0 +1,12 @@
+Name: Mayanja Festo
+Reg. number: VU-BSF-2607-1147-DAY
+Role: Pseudocode writer
+What I produced:
+ - The pseudocode for the whole program (design/pseudocode.txt): the
+   title, the two inputs and their checks, the three rate bands, the
+   fuel top-up, the hire charge, the total and the fare slip.
+ - My personal test row, row 7 (tests/row7_Mayanja.png): 9 hours,
+   inside town, total UGX 54,000.
+My main commits (short commit IDs):
+ 785980c Add personal test row 7 screenshot for Mayanja
+ 34a1c15 Add pseudocode for charges and slip
