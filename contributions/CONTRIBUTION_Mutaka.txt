@@ -4,4 +4,7 @@ Role: Coder
 What I produced:
  - Rate bands, hire charge, fuel top-up and total
    in src/cw1_g37.c
-My main commits (short commit IDs):8ca3f054 Add rate bands and total
+ - I ran my own test, row 3 (tests/
+row3_Mutaka.jpg): 6 hours, outside town, total UGX 47,000.
+My main commits:8ca3f054 Add rate bands and total
+21 f01fb My personal test row3_Mutaka Commit changes
