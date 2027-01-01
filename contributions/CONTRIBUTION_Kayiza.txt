@@ -2,6 +2,11 @@ Name: Kayiza Alex
 Reg. number: VU-BBC-2607-1510-DAY
 Role: Coder
 What I produced:
- - Added the test screenshot file `tests/row0_Kayiza.png` to the repository.
+ - I worked on the program (src/cw1_g37.c). I gave names to the
+   hour numbers 1, 3, 4, 6 and 12, so the code is easier to read
+   and easier to change.
+ - I ran my own test, row 0 (tests/row0_Kayiza.png). I typed 1 hour,
+   inside town, and the total was UGX 8,000.
 My main commits (short commit IDs):
-- 231ef23 (Add Kayiza screenshot) 
+ c24a300 Add named constants for hour limits and bands
+ 231ef23 Add Kayiza screenshot
